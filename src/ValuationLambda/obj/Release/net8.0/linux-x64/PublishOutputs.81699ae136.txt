@@ -1,0 +1,15 @@
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\ValuationLambda.deps.json
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\ValuationLambda.runtimeconfig.json
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\ValuationLambda.pdb
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\Amazon.Lambda.APIGatewayEvents.dll
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\Amazon.Lambda.Core.dll
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\Amazon.Lambda.Serialization.SystemTextJson.dll
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\Amazon.Lambda.SQSEvents.dll
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\AWSSDK.Core.dll
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\AWSSDK.DynamoDBv2.dll
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\AWSSDK.SQS.dll
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\Microsoft.Extensions.DependencyInjection.dll
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\Microsoft.Extensions.Logging.Abstractions.dll
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\System.Diagnostics.DiagnosticSource.dll
+D:\workspace\valuation\ValuationLambda\src\ValuationLambda\bin\Release\net8.0\publish\ValuationLambda.dll
